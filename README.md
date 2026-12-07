@@ -1,2 +1,3 @@
 # practise
-my first project
+my first repository
+author=yashaswini
